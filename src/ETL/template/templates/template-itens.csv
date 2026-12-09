@@ -15,9 +15,9 @@ itens,patrimonio,patrimonio,api,RecuperarCompraItemSigiloDTO,string,,Indica se o
 itens,codigoRegistroImobiliario,codigoRegistroImobiliario,api,RecuperarCompraItemSigiloDTO,string,,"Código de registro imobiliário, aplicável quando o item é um bem imóvel",2026-05-20,2026-05-21,TRUE,TRUE,ativo,14,13
 itens,criterioJulgamentoId,criterioJulgamentoId,api,RecuperarCompraItemSigiloDTO,integer,int64,Identificador do critério de julgamento associado ao item,2026-05-20,2026-05-21,TRUE,TRUE,ativo,15,14
 itens,criterioJulgamentoNome,criterioJulgamentoNome,api,RecuperarCompraItemSigiloDTO,string,,Nome do critério de julgamento associado ao item,2026-05-20,2026-05-21,TRUE,TRUE,ativo,16,15
-itens,situacaoCompraItem,situacaoCompraItem,api,RecuperarCompraItemSigiloDTO,string,,"Código da situação do item da compra (1 – Em andamento, 2 – Homologado, 3 – Anulado/Revogado/Cancelado, 4 – Deserto, 5 – Fracassado)",2026-05-20,2026-05-21,TRUE,TRUE,ativo,17,16
+itens,situacaoCompraItem,situacaoCompraItem,api,RecuperarCompraItemSigiloDTO,integer,int64,"Código da situação do item da compra (1 – Em andamento, 2 – Homologado, 3 – Anulado/Revogado/Cancelado, 4 – Deserto, 5 – Fracassado)",2026-05-20,2026-11-25,TRUE,TRUE,ativo,17,16
 itens,situacaoCompraItemNome,situacaoCompraItemNome,api,RecuperarCompraItemSigiloDTO,string,,Descrição da situação do item da compra,2026-05-20,2026-05-21,TRUE,TRUE,ativo,18,17
-itens,tipoBeneficio,tipoBeneficio,api,RecuperarCompraItemSigiloDTO,string,,Código do tipo de benefício aplicado ao item (domínio definido pelo PNCP),2026-05-20,2026-05-21,TRUE,TRUE,ativo,19,18
+itens,tipoBeneficio,tipoBeneficio,api,RecuperarCompraItemSigiloDTO,integer,int64,Código do tipo de benefício aplicado ao item (domínio definido pelo PNCP),2026-05-20,2026-11-25,TRUE,TRUE,ativo,19,18
 itens,tipoBeneficioNome,tipoBeneficioNome,api,RecuperarCompraItemSigiloDTO,string,,Nome do tipo de benefício aplicado ao item,2026-05-20,2026-05-21,TRUE,TRUE,ativo,20,19
 itens,incentivoProdutivoBasico,incentivoProdutivoBasico,api,RecuperarCompraItemSigiloDTO,boolean,,Indicador de incentivo produtivo básico associado ao item (True/False),2026-05-20,2026-05-21,TRUE,TRUE,ativo,21,20
 itens,dataInclusao,dataInclusao,api,RecuperarCompraItemSigiloDTO,string,date-time,Data em que o item foi incluído no PNCP,2026-05-20,2026-05-21,TRUE,TRUE,ativo,22,21
