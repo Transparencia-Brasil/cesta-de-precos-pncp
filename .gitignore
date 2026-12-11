@@ -276,3 +276,4 @@ tasks/alteracoes-no-banco-de-dados/sistemas-de-contratacao/inputs/contratacoes-d
 /tasks/analise-unidades-compradoras/tmp/*
 /tasks/analise-unidades-compradoras/output/*
 /tmp
+/tasks/barra-do-pirai/outputs/*
