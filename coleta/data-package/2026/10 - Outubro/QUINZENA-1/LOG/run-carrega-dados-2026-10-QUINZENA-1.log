@@ -5,3 +5,17 @@ Linhas lidas (após remover NA's): 67607
 Linhas lidas (após remover NA's): 9088
 Linhas lidas (após remover NA's): 5565
 Historico de cargas atualizado em 'C:/Users/rdurl/OneDrive/Documentos/cesta-de-precos-pncp/src/ETL/loaders/historico-cargas.csv' (5 linhas anexadas).
+
+---
+# REPESCAGEM DA INSTABILIDADE (18-Dec-2026 03:55:33)
+---
+
+Log original: 'tmp/recoleta-2026-10-q1/run-carrega-dados-2026-10-QUINZENA-1-complementar.log'
+
+- linhas lidas: 69646
+- linhas lidas: 9119
+- linhas lidas: 5588
+Linhas lidas (após remover NA's): 69646
+Linhas lidas (após remover NA's): 9119
+Linhas lidas (após remover NA's): 5588
+Historico de cargas atualizado em 'C:/Users/rdurl/OneDrive/Documentos/cesta-de-precos-pncp/src/ETL/loaders/historico-cargas.csv' (5 linhas anexadas).

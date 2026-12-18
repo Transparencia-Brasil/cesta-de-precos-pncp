@@ -13801,3 +13801,72 @@ Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■
 Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   
 Endpoint 9088 coletado Salvo o lote até o endpoint número: 9088 
 Lotes restantes: 0 
+
+---
+# REPESCAGEM DA INSTABILIDADE (18-Dec-2026 03:55:33)
+---
+
+Log original: 'tmp/recoleta-2026-10-q1/resultados/run-recoleta-coletor-resultados-2026-10-01-ate-2026-10-15.log'
+
+Mensagen de aviso:
+pacote 'httr2' foi compilado no R versão 4.6.1 
+Rows: 31 Columns: 57
+── Column specification ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Delimiter: ","
+chr  (10): endpoint, descricao, materialOuServico, materialOuServicoNome, unidadeMedida, itemCategoriaNome, criterioJulgamentoNome, situacaoCompra...
+dbl  (13): numeroItem, valorUnitarioEstimado, valorTotal, quantidade, itemCategoriaId, criterioJulgamentoId, situacaoCompraItem, tipoBeneficio, im...
+lgl  (32): orcamentoSigiloso, patrimonio, codigoRegistroImobiliario, incentivoProdutivoBasico, temResultado, aplicabilidadeMargemPreferenciaNormal...
+dttm  (2): dataInclusao, dataAtualizacao
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Endpoint 1 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 
+Endpoint 2 coletado Endpoint 3 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 
+Endpoint 4 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 5 coletado Endpoint 6 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 
+Endpoint 7 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 
+Endpoint 8 coletado Endpoint 9 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■                 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 10 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 11 coletado Endpoint 12 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■                 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 13 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■                 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 14 sem registros (HTTP 204). 
+Endpoint 15 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 
+Endpoint 16 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 17 sem registros (HTTP 204). 
+Endpoint 18 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 19 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 20 sem registros (HTTP 204). 
+Endpoint 21 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■                 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 22 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 23 sem registros (HTTP 204). 
+Endpoint 24 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■                 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   
+Endpoint 25 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   
+Endpoint 26 sem registros (HTTP 204). 
+Endpoint 27 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■                 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 28 sem registros (HTTP 204). 
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■                
+Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  
+Endpoint 29 coletado Waiting 2s for throttling delay ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   
+Endpoint 30 coletado Endpoint 31 coletado Salvo o lote até o endpoint número: 31 
+Lotes restantes: 0 
